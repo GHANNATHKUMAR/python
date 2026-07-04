@@ -1,0 +1,1 @@
+print(obj.name) # so Error AttributeError: 'Human' object has no attribute 'name'
